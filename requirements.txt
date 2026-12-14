@@ -1,0 +1,29 @@
+1 Question and Data 
+	State one main scientific question and briefly explain why it matters. 
+	Describe the dataset, variables, units, spatial and temporal coverage, and data source. 
+	Inspect the dimensions, coordinates, missing values, and numerical ranges before beginning the analysis. 
+	Include at least three checks that confirm the data or calculations behave as expected. 
+
+2 Analysis with Python and xarray 
+	Use xarray for a meaningful multidimensional analysis. 
+	Show the important data-processing steps, such as subsetting, grouping, resampling, unit conversion, masking, or calculating anomalies. 
+	Explain why the selected analysis answers your question. 
+	If you use a statistical test, identify the test, the samples being compared, and what statistical significance means in your analysis. 
+
+3 Functions and Testing 
+	Place reusable functions in at least one Python module and import them into the notebook. 
+	Write at least three functions. Use clear names, parameters, return values, comments, and docstrings. 
+	Test at least three functions or calculations. Include a normal case, a case that should fail or raise an error, and a vectorized test. 
+	Avoid repeating code and avoid paths that work only on your computer. 
+
+4 Figures and Interpretation 
+	Create at least three clear scientific figures that help tell the story of the project. 
+	Every figure must include readable labels, units, an appropriate color scale, and a caption. 
+	Explain the main result in your own words and connect it to the scientific question. 
+	Discuss uncertainty, limitations, and one useful next step. 
+
+5 Reproducibility and Git 
+	Use Git throughout the project and make meaningful commits as the work develops. 
+	Include a README that explains the question, data source, setup, and order for running the analysis. 
+	Include an environment.yml or requirements.txt file. 
+	Do not upload passwords, API keys, restricted data, or very large data files to GitHub. Provide data-access instructions instead. 
